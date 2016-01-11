@@ -1,3 +1,6 @@
+# Gipuma Wiki
+We present a new,  massively parallel method for high-quality multiview matching.
+
 Source code for the paper:
 
 _S. Galliani, K. Lasinger and K. Schindler_, [**Massively Parallel Multiview Stereopsis by Surface Normal Diffusion**](http://www.prs.igp.ethz.ch/content/dam/ethz/special-interest/baug/igp/photogrammetry-remote-sensing-dam/documents/pdf/galliani-lasinger-iccv15.pdf), ICCV 2015
