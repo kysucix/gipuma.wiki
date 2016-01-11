@@ -49,7 +49,7 @@ Use a point cloud visualizer to open the resulting ply file.
 because it allows to render points cloud with normals.
 
 ## Examples
- ### Middlebury
+### Middlebury
  inside gipuma directory first download middlebury data:
  ```bash
  ./scripts/download-middlebury.sh
