@@ -59,7 +59,7 @@ because it allows to render points cloud with normals.
  ```bash
  ./scripts/dinoSparseRing.sh
  ```
- It will fuse the dephmaps without considering point projecting on the image with an intensity lower than 20 (on a scale 0-255). The result should match the  middlebury benchmark submission (excluding [Poisson reconstruction](http://www.cs.jhu.edu/~misha/Code/PoissonRecon/))
+ It will fuse the dephmaps without considering point projecting on the image with an intensity lower than 15 (on a scale 0-255). The result should match the  middlebury benchmark submission (excluding [Poisson reconstruction](http://www.cs.jhu.edu/~misha/Code/PoissonRecon/))
 
 
 ### DTU dataset
