@@ -121,5 +121,34 @@ For example:
 
 ## Bugs
  _There are no bugs, just features! :P_
-
  Please use the github ticketing system. In this way other users might benefit from tips ans solutions from other users.
+
+## Contribution
+Feel free to open pull request or edit this wiki! :)
+
+## Tips and Hints for better reconstruction
+I'm quoting here part of an e-mail exchange I had where I describe some tips to get a better reconstruction:
+
+> First of all you can try to increase the blocksize, it's usually producing better normals
+> and often also a better reconstruction at the cost of higher runtime and sometimes stronger
+> fattening effects around thin structures.
+
+> Then you can try to make the fusion stage more conservative by reducing disp_thresh. Keep fixed normal_tresh
+> and num_consistent since they are already quite big in my experience, you might even increase them.
+
+> The final suggestion is an undocumented tip. During the plane refinement stage you can try
+> to decrease the disparity threshold and the disparity steps in the following way:
+> Modify this line https://github.com/kysucix/gipuma/blob/master/gipuma.cu#L959 with:
+> for ( float deltaZ = maxdisp; deltaZ >= 0.1f; deltaZ = deltaZ / 4.0f ) {
+> or even a more aggressive:
+> for ( float deltaZ = maxdisp; deltaZ >= 0.01f; deltaZ = deltaZ / 2.0f ) {
+> I will probably make this configurable at a certain point, without the need of this dirty hack.
+> The drawback will be longer runtime but with a higher change of jumping out of local minima.
+
+> Sometimes it worked better to use "good" instead of "best_n" in cost_comb, just give it a try.
+> In this way not the best n cost are aggregated but all the cost with a pairwise error within
+> good_factor(default 1.5) multiplied by the best cost.
+> It's a more data-driven approach which some times was giving better results.
+
+
+
