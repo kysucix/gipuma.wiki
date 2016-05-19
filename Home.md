@@ -27,6 +27,9 @@ _S. Galliani, K. Lasinger and K. Schindler_, [**Massively Parallel Multiview Ste
  - [Opencv](http://opencv.org) >= 2.4
  - [cmake](http://cmake.org)
 
+## Environment used to develop:
+- Ubuntu GNU/Linux 14.04 with nvidia gtx 980
+
 ## Tested Operating Systems
  - Ubuntu GNU/Linux 14.04 (use their repository for cuda sdk and nvidia drivers)
  - Windows with Visual Studio 2012/2013 (it's working directly with cmake)
