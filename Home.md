@@ -38,6 +38,7 @@ _S. Galliani, K. Lasinger and K. Schindler_, [**Massively Parallel Multiview Ste
  - GT720 (FAIL 05-2016)
  - GTX980 (PASS)
  - Titan X (PASS 06-2016)
+ - Quadro K4000 (PASS)
 
 ## How to compile it
 Use cmake for both Windows and Linux.
