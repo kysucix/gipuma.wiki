@@ -34,6 +34,11 @@ _S. Galliani, K. Lasinger and K. Schindler_, [**Massively Parallel Multiview Ste
  - Ubuntu GNU/Linux 14.04 (use their repository for cuda sdk and nvidia drivers)
  - Windows with Visual Studio 2012/2013 (it's working directly with cmake)
 
+## Tested GPUs
+ - GT720 (FAIL 05-2016)
+ - GTX980 (PASS)
+ - Titan X (PASS 06-2016)
+
 ## How to compile it
 Use cmake for both Windows and Linux.
 For linux it gets as easy as:
