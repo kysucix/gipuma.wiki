@@ -23,7 +23,7 @@ _S. Galliani, K. Lasinger and K. Schindler_, [**Massively Parallel Multiview Ste
 
 ## Requirements:
  - [Cuda](https://developer.nvidia.com/cuda-downloads) >= 6.0
- - Nvidia video card with compute capability at least 3.0, see https://en.wikipedia.org/wiki/CUDA#Supported_GPUs
+ - Nvidia video card with compute capability at least 3.0, see https://en.wikipedia.org/wiki/CUDA#GPUs_supported
  - [Opencv](http://opencv.org) >= 2.4
  - [cmake](http://cmake.org)
 
